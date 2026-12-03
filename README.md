@@ -34,21 +34,27 @@ sound effects through a 4-bit resistor-ladder DAC.
 | Collisions | Each frame, the missile's position is checked against the box of every live invader (16 px wide, 10 px tall). |
 | Clock | PLL set to 80 MHz. |
 
-## Source files
+## Repository structure
 
-| File | What it does |
-|------|--------------|
-| `SpaceInvaders.c` | Game: sprites, `Game_Init`, `Move`, `Draw`, start and game-over screens, SysTick and Port F handlers |
-| `Nokia5110.c/.h` | SSI2 driver for the Nokia 5110: init, text, bitmap drawing, frame buffer |
-| `ADC1SS3.c/.h` | ADC1 sample sequencer 3 on PE5 for the slide pot |
-| `Sound.c/.h` | Sound sample tables (shoot, killed, explosion, invader steps) and playback |
-| `DAC.c/.h` | 4-bit DAC output on PA2–PA5 |
-| `Timer1.c/.h` | Timer1A periodic interrupt that calls the sound playback routine |
-| `Systick.c/.h` | 100 ms SysTick interrupt and delay helpers |
-| `switch.c/.h` | SW1/SW2 setup with edge interrupts |
-| `PLL.c/.h` | 80 MHz system clock |
-| `startup.s`, `tm4c123gh6pm.h` | TM4C123 startup code and register definitions |
-| `SpaceInvaders.uvprojx` | Keil project |
+```
+├── keil/
+│   └── SpaceInvaders.uvprojx   # Keil project – open this
+├── src/
+│   ├── SpaceInvaders.c         # Game: sprites, Game_Init, Move, Draw, screens, SysTick/Port F handlers
+│   ├── Nokia5110.c             # SSI2 driver for the Nokia 5110: text, bitmaps, frame buffer
+│   ├── ADC1SS3.c               # ADC1 sample sequencer 3 on PE5 for the slide pot
+│   ├── Sound.c                 # Sound sample tables (shoot, killed, explosion, invader steps) and playback
+│   ├── DAC.c                   # 4-bit DAC output on PA2–PA5
+│   ├── Timer1.c                # Timer1A periodic interrupt that calls the sound playback routine
+│   ├── Systick.c               # 100 ms SysTick interrupt and delay helpers
+│   ├── switch.c                # SW1/SW2 setup with edge interrupts
+│   ├── PLL.c                   # 80 MHz system clock
+│   └── startup.s               # TM4C123 startup code
+└── inc/
+    ├── Nokia5110.h, ADC1SS3.h, Sound.h, DAC.h,
+    ├── Timer1.h, Systick.h, switch.h, PLL.h
+    └── tm4c123gh6pm.h          # TM4C123 register definitions
+```
 
 ---
 
@@ -78,6 +84,8 @@ The ladder output drives the speaker/amplifier input.
 
 ## Building
 
-1. Open `SpaceInvaders.uvprojx` in Keil uVision 5 (device TM4C123GH6PM).
+1. Open `keil/SpaceInvaders.uvprojx` in Keil uVision 5 (device TM4C123GH6PM).
+   The project compiles the files in `src/` and finds headers in `inc/`;
+   build output goes to `keil/Objects/`.
 2. In **Options for Target > Debug**, select **Stellaris ICDI**.
 3. Build with **F7**, flash with **F8**, then press reset.

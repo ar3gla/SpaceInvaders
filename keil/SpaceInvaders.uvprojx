@@ -49,14 +49,14 @@
             <NotGenerated>0</NotGenerated>
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
-          <OutputDirectory>.\</OutputDirectory>
+          <OutputDirectory>.\Objects\</OutputDirectory>
           <OutputName>SpaceInvaders</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>1</CreateHexFile>
           <DebugInformation>1</DebugInformation>
           <BrowseInformation>1</BrowseInformation>
-          <ListingPath>.\</ListingPath>
+          <ListingPath>.\Listings\</ListingPath>
           <HexFormatSelection>1</HexFormatSelection>
           <Merge32K>0</Merge32K>
           <CreateBatchFile>0</CreateBatchFile>
@@ -341,7 +341,7 @@
               <MiscControls></MiscControls>
               <Define>rvmdk PART_LM4F120H5QR</Define>
               <Undefine></Undefine>
-              <IncludePath>..;..\..\..</IncludePath>
+              <IncludePath>..\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -388,52 +388,52 @@
             <File>
               <FileName>startup.s</FileName>
               <FileType>2</FileType>
-              <FilePath>.\startup.s</FilePath>
+              <FilePath>..\src\startup.s</FilePath>
             </File>
             <File>
               <FileName>SpaceInvaders.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\SpaceInvaders.c</FilePath>
+              <FilePath>..\src\SpaceInvaders.c</FilePath>
             </File>
             <File>
               <FileName>Nokia5110.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Nokia5110.c</FilePath>
+              <FilePath>..\src\Nokia5110.c</FilePath>
             </File>
             <File>
               <FileName>PLL.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\PLL.c</FilePath>
+              <FilePath>..\src\PLL.c</FilePath>
             </File>
             <File>
               <FileName>Systick.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Systick.c</FilePath>
+              <FilePath>..\src\Systick.c</FilePath>
             </File>
             <File>
               <FileName>switch.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\switch.c</FilePath>
+              <FilePath>..\src\switch.c</FilePath>
             </File>
             <File>
               <FileName>ADC1SS3.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\ADC1SS3.c</FilePath>
+              <FilePath>..\src\ADC1SS3.c</FilePath>
             </File>
             <File>
               <FileName>Sound.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Sound.c</FilePath>
+              <FilePath>..\src\Sound.c</FilePath>
             </File>
             <File>
               <FileName>DAC.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\DAC.c</FilePath>
+              <FilePath>..\src\DAC.c</FilePath>
             </File>
             <File>
               <FileName>Timer1.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Timer1.c</FilePath>
+              <FilePath>..\src\Timer1.c</FilePath>
             </File>
           </Files>
         </Group>
