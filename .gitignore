@@ -1,0 +1,23 @@
+# Keil MDK build output and per-user settings
+*.uvoptx
+*.uvguix*
+*.dep
+*.d
+*.o
+*.lst
+*.map
+*.axf
+*.htm
+*.lnp
+*.hex
+*.iex
+*.scvd
+Objects/
+Listings/
+RTE/
+DebugConfig/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
